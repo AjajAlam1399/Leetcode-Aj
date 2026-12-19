@@ -19,7 +19,7 @@ public:
                 }
             }
             else if(nums[s]>nums[mid]){
-                if(target<nums[s] && target>nums[mid]){
+                if(target<nums[s] && target>=nums[mid]){
                     s=mid+1;
                 }
                 else{
